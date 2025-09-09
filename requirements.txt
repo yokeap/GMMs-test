@@ -1,0 +1,16 @@
+ipykernel
+jupyter
+pandas
+numpy==1.23.5
+matplotlib
+seaborn
+scikit-learn
+finplot
+yfinance
+xgboost
+lightgbm
+pandas_ta
+flask
+flask-cors
+flask-socketio
+backtesting
